@@ -1,0 +1,132 @@
+# 🚀 Code Review Sentiment Analyzer
+
+### NLP-Powered Developer Communication Intelligence
+
+---
+
+## 📌 Overview
+
+The **Code Review Sentiment Analyzer** is an end-to-end Machine Learning & NLP project that analyzes GitHub pull request comments to classify their tone as:
+
+* Positive
+* Negative
+* Constructive
+
+It helps engineering teams **monitor communication health**, identify **toxic patterns**, and generate **actionable insights** to improve collaboration.
+
+---
+
+## 🎯 Problem Statement
+
+Code reviews are critical for software quality, but poor communication can negatively impact team productivity and morale.
+
+This project solves that by:
+
+* Detecting tone in code review comments
+* Tracking sentiment trends over time
+* Identifying negative or toxic behavior patterns
+
+---
+
+## 🧠 Key Features
+
+* 🔍 Multi-class sentiment classification (Constructive / Harsh / Neutral)
+* 🤖 Transformer-based NLP model (DistilBERT)
+* 📊 Sentiment distribution & trend analysis
+* 👨‍💻 Developer behavior insights
+* ⚠️ Toxic comment detection
+* 🔮 Real-time prediction for new comments
+
+---
+
+## 🛠️ Tech Stack
+
+| Category              | Tools Used                            |
+| --------------------- | ------------------------------------- |
+| Language              | Python                                |
+| NLP Model             | HuggingFace Transformers (DistilBERT) |
+| ML Libraries          | Scikit-learn                          |
+| Data Handling         | Pandas, NumPy                         |
+| Visualization         | Matplotlib, Seaborn                   |
+| Deployment (Optional) | Streamlit / FastAPI                   |
+
+---
+
+## 📂 Project Structure
+
+```
+📦 Code-Review-Sentiment-Analyzer
+ ┣ 📜 sentiment_analyzer.ipynb
+ ┣ 📜 requirements.txt
+ ┣ 📜 README.md
+ ┗ 📂 data
+```
+
+---
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/your-username/code-review-sentiment-analyzer.git
+cd code-review-sentiment-analyzer
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ Usage
+
+Run the notebook in Google Colab or Jupyter:
+
+https://colab.research.google.com/drive/1nhA6mK2RvwDyaL_DMuKlcLCiPmy6BCst?usp=sharing
+
+---
+
+## 🔮 Example Predictions
+
+| Comment                                | Prediction   |
+| -------------------------------------- | ------------ |
+| "Great work, just refactor this part." | Constructive |
+| "This is completely wrong. Fix it."    | Negative     |
+| "Looks fine to me."                    | Positive     |
+
+---
+
+---
+
+## 🌐 Future Enhancements
+
+* 📈 Power BI dashboard for business insights
+* 🌍 Live GitHub API integration
+* 🔊 Comment tone rewriting (AI suggestion system)
+* 📩 Slack/Email alerts for toxic comments
+* 🧠 Sarcasm detection using advanced NLP
+
+---
+
+## 💡 Business Impact
+
+* Improves team collaboration
+* Detects toxic communication early
+* Enhances developer productivity
+* Provides data-driven team insights
+
+---
+
+## 🏆 Resume Highlight
+
+Built an NLP-based sentiment analysis system using DistilBERT to classify GitHub PR comments into constructive, Positive and Negative tones, with interactive visualizations for tracking communication trends and developer behavior insights.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork this repo and submit a pull request.
+
+---
+
+## ⭐ If you found this useful
+
+Give it a ⭐ on GitHub!
+
+---
